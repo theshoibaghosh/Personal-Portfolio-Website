@@ -6,10 +6,9 @@ The website is designed to present professional information in a clean, modern, 
 
 ## Live Website
 
-#1.
-https://amitghosh.netlify.app/
-#2.
-https://mithunghosh.netlify.app/
+
+* https://amitghosh.netlify.app/
+* https://mithunghosh.netlify.app/
 
 ## Features
 
