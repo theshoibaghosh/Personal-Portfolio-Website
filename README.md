@@ -1,14 +1,15 @@
 # Personal-Portfolio-Website
 
-# Amit Ghosh Portfolio Website
-
-This repository contains the source code for Amit Ghosh's personal portfolio website.
+This repository contains the Personal Portfolio Website design and the details of them.
 
 The website is designed to present professional information in a clean, modern, and responsive format. It showcases Amit's profile, skills, experience, achievements, and contact details while providing visitors with an engaging browsing experience across desktop and mobile devices.
 
 ## Live Website
 
+#1.
 https://amitghosh.netlify.app/
+#2.
+https://mithunghosh.netlify.app/
 
 ## Features
 
